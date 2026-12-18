@@ -1,0 +1,9 @@
+| Spore Blossom | Gilded Blackstone | Red Sand (×8) |
+|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/wiki/Darkvodou/Craft_Custom/images/recipes/spore_blossom.png" width="260"> | <img src="https://raw.githubusercontent.com/wiki/Darkvodou/Craft_Custom/images/recipes/gilded_blackstone.png" width="260"> | <img src="https://raw.githubusercontent.com/wiki/Darkvodou/Craft_Custom/images/recipes/red_sand.png" width="260"> |
+
+| Black Dye | Block of Quartz (×4) |
+|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/wiki/Darkvodou/Craft_Custom/images/recipes/black_dye.png" width="260"> | <img src="https://raw.githubusercontent.com/wiki/Darkvodou/Craft_Custom/images/recipes/minecraft_quartz_block.png" width="260"> |
+
+The Block of Quartz recipe replaces the vanilla one: 4 quartz give **4 blocks** instead of one, so nothing is lost when recycling.
