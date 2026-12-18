@@ -16,6 +16,10 @@ A Minecraft datapack that adds recipes for items that are unobtainable or hard t
 - [[Stonecutter|Stonecutter]]
 - [[Wool|Wool]]
 
+## Mod compatibility
+
+- [[BetterNether|BetterNether]]
+
 ## Installation
 
 1. Download the datapack (zip from the [latest release](https://github.com/Darkvodou/Craft_Custom/releases) or from the repository).

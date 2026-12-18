@@ -9,3 +9,6 @@
 - [[Blast Furnace|Blast-Furnace]]
 - [[Stonecutter|Stonecutter]]
 - [[Wool|Wool]]
+
+**Mod compatibility**
+- [[BetterNether|BetterNether]]
