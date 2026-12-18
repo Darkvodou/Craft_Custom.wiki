@@ -2,7 +2,7 @@
 
 A Minecraft datapack that adds recipes for items that are unobtainable or hard to farm in survival.
 
-- **Version:** 1.3
+- **Version:** 1.4
 - **Minecraft:** 26.3 (pack format 121)
 
 ## Recipes
