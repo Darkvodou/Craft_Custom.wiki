@@ -19,6 +19,7 @@ A Minecraft datapack that adds recipes for items that are unobtainable or hard t
 ## Mod compatibility
 
 - [[BetterNether|BetterNether]]
+- [[BetterEnd|BetterEnd]]
 
 ## Installation
 

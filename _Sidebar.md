@@ -12,3 +12,4 @@
 
 **Mod compatibility**
 - [[BetterNether|BetterNether]]
+- [[BetterEnd|BetterEnd]]
